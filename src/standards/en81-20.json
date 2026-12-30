@@ -1,0 +1,150 @@
+{
+ "accessibility": {
+  "clause": "EN 81-70 accessibility (VERIFY)",
+  "minCarD": 1400,
+  "minCarW": 1100,
+  "minDoorW": 900,
+  "verify": true
+ },
+ "buffer": {
+  "clause": "Buffer stroke by speed/type: VERIFY",
+  "minStrokeMm": 65,
+  "strokePerSpeedMm": 135,
+  "verify": true
+ },
+ "carAreaTable": [
+  {
+   "clause": "EN 81-20 car area table (VERIFY)",
+   "maxCarAreaM2": 1.04,
+   "persons": 4,
+   "ratedLoadKg": 320,
+   "verify": true
+  },
+  {
+   "clause": "EN 81-20 car area table (VERIFY)",
+   "maxCarAreaM2": 1.3,
+   "persons": 6,
+   "ratedLoadKg": 450,
+   "verify": true
+  },
+  {
+   "clause": "EN 81-20 car area table (VERIFY)",
+   "maxCarAreaM2": 1.66,
+   "persons": 8,
+   "ratedLoadKg": 630,
+   "verify": true
+  },
+  {
+   "clause": "EN 81-20 car area table (VERIFY)",
+   "maxCarAreaM2": 2.0,
+   "persons": 10,
+   "ratedLoadKg": 800,
+   "verify": true
+  },
+  {
+   "clause": "EN 81-20 car area table (VERIFY)",
+   "maxCarAreaM2": 2.4,
+   "persons": 13,
+   "ratedLoadKg": 1000,
+   "verify": true
+  },
+  {
+   "clause": "EN 81-20 car area table (VERIFY)",
+   "maxCarAreaM2": 2.95,
+   "persons": 17,
+   "ratedLoadKg": 1275,
+   "verify": true
+  },
+  {
+   "clause": "EN 81-20 car area table (VERIFY)",
+   "maxCarAreaM2": 3.56,
+   "persons": 21,
+   "ratedLoadKg": 1600,
+   "verify": true
+  },
+  {
+   "clause": "EN 81-20 car area table (VERIFY)",
+   "maxCarAreaM2": 4.2,
+   "persons": 26,
+   "ratedLoadKg": 2000,
+   "verify": true
+  },
+  {
+   "clause": "EN 81-20 car area table (VERIFY)",
+   "maxCarAreaM2": 5.0,
+   "persons": 33,
+   "ratedLoadKg": 2500,
+   "verify": true
+  }
+ ],
+ "clearances": {
+  "carRearToCwtMm": 200,
+  "carToShaftSideMm": 250,
+  "clause": "Manufacturer layout / EN 81-20 \u00a75.2 (VERIFY)",
+  "doorSideMm": 100,
+  "verify": true
+ },
+ "edition": "2020",
+ "id": "en81-20",
+ "name": "EN 81-20 / ISO 4190-1",
+ "notes": [
+  "TODO: verify every value against a licensed EN 81-20:2020 / ISO 4190-1 copy before production use.",
+  "Pit/overhead are manufacturer-dependent; app values are preliminary minima only."
+ ],
+ "overhead": {
+  "clause": "Headroom/refuge: EN 81-20 \u00a75.2.5 (VERIFY values)",
+  "refugeMm": 1000,
+  "topClearanceMm": 600,
+  "verify": true
+ },
+ "pit": {
+  "baseMm": 1100,
+  "clause": "Pit depth + refuge: VERIFY vs manufacturer and EN 81-20 \u00a75.2.5",
+  "perSpeedMm": 200,
+  "verify": true
+ },
+ "typicalCars": [
+  {
+   "carD": 1250,
+   "carW": 1000,
+   "clause": "ISO 4190-1 preferred sizes (VERIFY)",
+   "doorW": 800,
+   "ratedLoadKg": 450,
+   "shaftD": 1550,
+   "shaftW": 1500,
+   "verify": true
+  },
+  {
+   "carD": 1400,
+   "carW": 1100,
+   "clause": "ISO 4190-1 preferred sizes (VERIFY)",
+   "doorW": 800,
+   "ratedLoadKg": 630,
+   "shaftD": 1700,
+   "shaftW": 1600,
+   "verify": true
+  },
+  {
+   "carD": 1400,
+   "carW": 1600,
+   "clause": "ISO 4190-1 preferred sizes (VERIFY)",
+   "doorW": 900,
+   "ratedLoadKg": 1000,
+   "shaftD": 1700,
+   "shaftW": 2100,
+   "verify": true
+  },
+  {
+   "carD": 2400,
+   "carW": 1400,
+   "clause": "ISO 4190-1 hospital/bed (VERIFY)",
+   "doorW": 1100,
+   "ratedLoadKg": 1600,
+   "shaftD": 2700,
+   "shaftW": 1900,
+   "verify": true
+  }
+ ],
+ "units": "mm-kg-ms",
+ "version": "0.1.0"
+}

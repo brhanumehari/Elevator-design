@@ -1,0 +1,102 @@
+{
+ "accessibility": {
+  "clause": "ADA / A17.1 accessibility (VERIFY)",
+  "minCarD": 1295,
+  "minCarW": 1372,
+  "minDoorW": 914,
+  "verify": true
+ },
+ "buffer": {
+  "clause": "Buffer stroke: VERIFY",
+  "minStrokeMm": 65,
+  "strokePerSpeedMm": 135,
+  "verify": true
+ },
+ "carAreaTable": [
+  {
+   "clause": "ASME A17.1 max net platform area, 2000 lb (VERIFY)",
+   "maxCarAreaM2": 1.77,
+   "persons": 12,
+   "ratedLoadKg": 907,
+   "verify": true
+  },
+  {
+   "clause": "ASME A17.1 max net platform area, 2500 lb (VERIFY)",
+   "maxCarAreaM2": 2.14,
+   "persons": 15,
+   "ratedLoadKg": 1134,
+   "verify": true
+  },
+  {
+   "clause": "ASME A17.1 max net platform area, 3000 lb (VERIFY)",
+   "maxCarAreaM2": 2.51,
+   "persons": 18,
+   "ratedLoadKg": 1361,
+   "verify": true
+  },
+  {
+   "clause": "ASME A17.1 max net platform area, 3500 lb (VERIFY)",
+   "maxCarAreaM2": 2.88,
+   "persons": 21,
+   "ratedLoadKg": 1588,
+   "verify": true
+  },
+  {
+   "clause": "ASME A17.1 max net platform area, 4000 lb (VERIFY)",
+   "maxCarAreaM2": 3.25,
+   "persons": 24,
+   "ratedLoadKg": 1814,
+   "verify": true
+  }
+ ],
+ "clearances": {
+  "carRearToCwtMm": 200,
+  "carToShaftSideMm": 254,
+  "clause": "Manufacturer layout (VERIFY)",
+  "doorSideMm": 100,
+  "verify": true
+ },
+ "edition": "VERIFY edition",
+ "id": "asme-a17.1",
+ "name": "ASME A17.1 / CSA B44",
+ "notes": [
+  "TODO: verify against licensed ASME A17.1/CSA B44 edition for the jurisdiction.",
+  "Internal model is mm/kg; imperial is display-only."
+ ],
+ "overhead": {
+  "clause": "Overhead/refuge: VERIFY vs A17.1",
+  "refugeMm": 1067,
+  "topClearanceMm": 610,
+  "verify": true
+ },
+ "pit": {
+  "baseMm": 1219,
+  "clause": "Pit depth: VERIFY vs A17.1 + manufacturer",
+  "perSpeedMm": 200,
+  "verify": true
+ },
+ "typicalCars": [
+  {
+   "carD": 1295,
+   "carW": 1727,
+   "clause": "Typical 2500 lb passenger (VERIFY)",
+   "doorW": 1067,
+   "ratedLoadKg": 1134,
+   "shaftD": 1727,
+   "shaftW": 2235,
+   "verify": true
+  },
+  {
+   "carD": 1295,
+   "carW": 2032,
+   "clause": "Typical 3500 lb passenger (VERIFY)",
+   "doorW": 1219,
+   "ratedLoadKg": 1588,
+   "shaftD": 1727,
+   "shaftW": 2540,
+   "verify": true
+  }
+ ],
+ "units": "mm-kg-ms (converted)",
+ "version": "0.1.0"
+}
